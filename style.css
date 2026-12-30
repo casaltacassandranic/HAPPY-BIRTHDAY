@@ -79,7 +79,7 @@ html, body {
   position: relative; /* or absolute if overlaying the cake */
   z-index: 3;
   pointer-events: auto;
-  bottom: -2%;
+  bottom: -1%;
   padding-bottom: 0%;
 }
 
